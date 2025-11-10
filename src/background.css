@@ -1,0 +1,100 @@
+.cont {
+  background-color: white;
+  height: 100px;
+  width: 250px;
+  padding: 10px;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 40px;
+  box-shadow: 7px 4px 15px 0px rgba(0, 0, 0, 0.34);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.cont::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 42px;
+  background: linear-gradient(135deg, #ff6a88, #8ec5fc);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+
+.cont:hover::before {
+  opacity: 1;
+}
+
+
+.cont:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.5);
+}
+
+.main-cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.RED{
+    border: 1px solid gray;
+    border-radius: 4px;
+    height: 40px;
+    width: 100px;
+}
+.RED:hover{
+    background-color: red;
+
+}
+.blue{
+    border: 1px solid gray;
+    border-radius: 4px;
+    height: 40px;
+    width: 100px;
+
+}
+.blue:hover{
+    background-color: blue;
+}
+.pink{
+    border: 1px solid gray;
+    border-radius: 4px;
+    height: 40px;
+    width: 100px;
+
+}
+.pink:hover{
+    background-color: pink;
+}
+.yellow{
+    border: 1px solid gray;
+    border-radius: 4px;
+    height: 40px;
+    width: 100px;
+
+}
+.yellow:hover{
+    background-color: yellow;
+}
+.purple{
+    border: 1px solid gray;
+    border-radius: 4px;
+    height: 40px;
+    width: 100px;
+
+}
+.purple:hover{
+    background-color: purple
+}
+
